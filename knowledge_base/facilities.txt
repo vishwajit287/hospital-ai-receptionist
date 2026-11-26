@@ -1,0 +1,15 @@
+Hospital Facilities
+
+Add verified information about:
+
+- Intensive Care Unit (ICU)
+- Emergency Department
+- Laboratory
+- Pharmacy
+- Radiology
+- Ambulance services
+- Parking facilities
+- Patient waiting areas
+
+Do not confirm the availability of a facility unless it is
+documented in this knowledge base.

@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: hospital-ai-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hospital_ai
+      POSTGRES_USER: hospital_user
+      POSTGRES_PASSWORD: Pdgs@1252
+    ports:
+      - "5432:5432"
+    volumes:
+      - hospital_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  hospital_postgres_data:

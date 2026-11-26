@@ -1,0 +1,16 @@
+Q: How can I book an appointment?
+
+A: Patients can request an appointment through the hospital
+receptionist. The receptionist will check doctor availability
+and assist with booking.
+
+Q: Can I ask about hospital departments?
+
+A: Yes. The AI receptionist can provide information about
+departments documented in the hospital knowledge base.
+
+Q: Can I get emergency assistance through the AI receptionist?
+
+A: The AI receptionist does not provide emergency medical care.
+For a suspected emergency, patients should contact local
+emergency services or go to the nearest emergency department.

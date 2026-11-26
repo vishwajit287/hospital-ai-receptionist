@@ -1,0 +1,6 @@
+Hospital Name: Sample City Hospital
+Address: Pune, Maharashtra
+Working Hours: Monday to Saturday, 9 AM to 8 PM
+Sunday: 10 AM to 2 PM
+Emergency Department: Available 24 hours.
+Contact Number: 020-XXXXXXXX

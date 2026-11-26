@@ -1,0 +1,8 @@
+Cardiology:
+Provides consultation for heart-related conditions.
+
+Dermatology:
+Provides consultation for skin and hair-related concerns.
+
+Orthopedics:
+Provides consultation for bone, joint and musculoskeletal concerns.
